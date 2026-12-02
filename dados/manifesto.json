@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T13:30:27+00:00",
+ "gerado_em": "2026-12-02T08:29:33+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -218,11 +218,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "PA": {
    "arquivo": "cub-PA.json",
@@ -288,8 +288,8 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     },
     "cbic-19": {
      "nome": "Sinduscon-Noroeste-PR",
@@ -300,7 +300,7 @@
      "meses": 133
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "RJ": {
    "arquivo": "cub-RJ.json",
@@ -366,11 +366,11 @@
      "origem": "https://sinduscon-rs.com.br/cub-rs/ (Série Histórica – Valor)",
      "principal": true,
      "primeiro": "2007-02",
-     "ultimo": "2026-10",
-     "meses": 237
+     "ultimo": "2026-11",
+     "meses": 238
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "SC": {
    "arquivo": "cub-SC.json",
@@ -380,11 +380,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2016-03",
-     "ultimo": "2026-10",
-     "meses": 128
+     "ultimo": "2026-11",
+     "meses": 129
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "SE": {
    "arquivo": "cub-SE.json",
@@ -408,11 +408,11 @@
      "origem": "https://sindusconsp.com.br/servicos/cub/ (Boletim Econômico)",
      "principal": true,
      "primeiro": "2017-01",
-     "ultimo": "2026-10",
-     "meses": 106
+     "ultimo": "2026-11",
+     "meses": 107
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   }
  }
 }
