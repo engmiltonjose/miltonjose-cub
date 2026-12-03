@@ -17683,6 +17683,140 @@
      "coletado_em": "2026-11-21"
     }
    }
+  },
+  "2026-11": {
+   "sinduscon-ro": {
+    "com": {
+     "valores": {
+      "R1-B": {
+       "total": 2454.2
+      },
+      "R1-N": {
+       "total": 2603.96
+      },
+      "R1-A": {
+       "total": 3509.76
+      },
+      "PP4-B": {
+       "total": 2472.21
+      },
+      "PP4-N": {
+       "total": 2658.63
+      },
+      "R8-A": {
+       "total": 2903.72
+      },
+      "R8-B": {
+       "total": 2386.14
+      },
+      "R8-N": {
+       "total": 2336.66
+      },
+      "R16-A": {
+       "total": 3077.98
+      },
+      "PIS": {
+       "total": 1738.69
+      },
+      "R16-N": {
+       "total": 2312.93
+      },
+      "CAL8-N": {
+       "total": 3011.01
+      },
+      "CAL8-A": {
+       "total": 3306.31
+      },
+      "CSL8-N": {
+       "total": 2377.87
+      },
+      "CSL8-A": {
+       "total": 2619.33
+      },
+      "CSL16-N": {
+       "total": 3205.55
+      },
+      "CSL16-A": {
+       "total": 3488.45
+      },
+      "RP1Q": {
+       "total": 2175.38
+      },
+      "GI": {
+       "total": 1279.29
+      }
+     },
+     "origem": {
+      "arquivo": "http://sindusconro.com.br/home/?wpfb_dl=612"
+     },
+     "coletado_em": "2026-12-03"
+    },
+    "sem": {
+     "valores": {
+      "R1-B": {
+       "total": 2550.23
+      },
+      "R1-N": {
+       "total": 2738.84
+      },
+      "R1-A": {
+       "total": 3656.13
+      },
+      "PP4-B": {
+       "total": 2553.09
+      },
+      "PP4-N": {
+       "total": 2777.88
+      },
+      "R8-A": {
+       "total": 3016.9
+      },
+      "R8-B": {
+       "total": 2462.15
+      },
+      "R8-N": {
+       "total": 2443.94
+      },
+      "R16-A": {
+       "total": 3205.17
+      },
+      "PIS": {
+       "total": 1804.09
+      },
+      "R16-N": {
+       "total": 2416.18
+      },
+      "CAL8-N": {
+       "total": 3130.89
+      },
+      "CAL8-A": {
+       "total": 3427.32
+      },
+      "CSL8-N": {
+       "total": 2485.76
+      },
+      "CSL8-A": {
+       "total": 2730.12
+      },
+      "CSL16-N": {
+       "total": 3349.15
+      },
+      "CSL16-A": {
+       "total": 3635.98
+      },
+      "RP1Q": {
+       "total": 2305.09
+      },
+      "GI": {
+       "total": 1339.29
+      }
+     },
+     "origem": {
+      "arquivo": "http://sindusconro.com.br/home/?wpfb_dl=611"
+     },
+     "coletado_em": "2026-12-03"
+    }
+   }
   }
  }
 }

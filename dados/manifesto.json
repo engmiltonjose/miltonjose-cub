@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T13:30:53+00:00",
+ "gerado_em": "2026-12-03T13:08:46+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -142,8 +142,8 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-07",
-     "meses": 130
+     "ultimo": "2026-10",
+     "meses": 133
     },
     "cbic-32": {
      "nome": "Sinduscon-Juiz de Fora",
@@ -296,8 +296,8 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": false,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
    "ultimo": "2026-11"
@@ -338,11 +338,11 @@
      "origem": "http://sindusconro.com.br/home/?page_id=41",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "RR": {
    "arquivo": "cub-RR.json",

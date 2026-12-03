@@ -2234,7 +2234,7 @@
  "MG": {
   "mes": "2026-10",
   "sem": {
-   "fonte": "Sinduscon-MG (site)",
+   "fonte": "Sinduscon-MG",
    "valores": {
     "R1-B": {
      "mat": 1204.25,
@@ -2372,7 +2372,7 @@
    }
   },
   "com": {
-   "fonte": "Sinduscon-MG (site)",
+   "fonte": "Sinduscon-MG",
    "valores": {
     "R1-B": {
      "mat": 1204.25,
@@ -4870,66 +4870,66 @@
   }
  },
  "RO": {
-  "mes": "2026-10",
+  "mes": "2026-11",
   "sem": {
    "fonte": "Sinduscon-RO",
    "valores": {
     "R1-B": {
-     "total": 2532.96
+     "total": 2550.23
     },
     "R1-N": {
-     "total": 2732.1
+     "total": 2738.84
     },
     "R1-A": {
-     "total": 3646.12
+     "total": 3656.13
     },
     "PP4-B": {
-     "total": 2534.35
+     "total": 2553.09
     },
     "PP4-N": {
-     "total": 2770.42
+     "total": 2777.88
     },
     "R8-A": {
-     "total": 3009.87
+     "total": 3016.9
     },
     "R8-B": {
-     "total": 2443.95
+     "total": 2462.15
     },
     "R8-N": {
-     "total": 2436.79
+     "total": 2443.94
     },
     "R16-A": {
-     "total": 3197.27
+     "total": 3205.17
     },
     "PIS": {
-     "total": 1786.84
+     "total": 1804.09
     },
     "R16-N": {
-     "total": 2410.14
+     "total": 2416.18
     },
     "CAL8-N": {
-     "total": 3124.33
+     "total": 3130.89
     },
     "CAL8-A": {
-     "total": 3420.76
+     "total": 3427.32
     },
     "CSL8-N": {
-     "total": 2479.42
+     "total": 2485.76
     },
     "CSL8-A": {
-     "total": 2722.77
+     "total": 2730.12
     },
     "CSL16-N": {
-     "total": 3339.3
+     "total": 3349.15
     },
     "CSL16-A": {
-     "total": 3626.51
+     "total": 3635.98
     },
     "RP1Q": {
-     "total": 2296.36
+     "total": 2305.09
     },
     "GI": {
-     "total": 1337.41
+     "total": 1339.29
     }
    }
   },
@@ -4937,61 +4937,61 @@
    "fonte": "Sinduscon-RO",
    "valores": {
     "R1-B": {
-     "total": 2436.93
+     "total": 2454.2
     },
     "R1-N": {
-     "total": 2597.22
+     "total": 2603.96
     },
     "R1-A": {
-     "total": 3499.75
+     "total": 3509.76
     },
     "PP4-B": {
-     "total": 2453.47
+     "total": 2472.21
     },
     "PP4-N": {
-     "total": 2651.17
+     "total": 2658.63
     },
     "R8-A": {
-     "total": 2896.7
+     "total": 2903.72
     },
     "R8-B": {
-     "total": 2367.94
+     "total": 2386.14
     },
     "R8-N": {
-     "total": 2329.5
+     "total": 2336.66
     },
     "R16-A": {
-     "total": 3070.08
+     "total": 3077.98
     },
     "PIS": {
-     "total": 1721.44
+     "total": 1738.69
     },
     "R16-N": {
-     "total": 2306.89
+     "total": 2312.93
     },
     "CAL8-N": {
-     "total": 3004.46
+     "total": 3011.01
     },
     "CAL8-A": {
-     "total": 3299.75
+     "total": 3306.31
     },
     "CSL8-N": {
-     "total": 2371.54
+     "total": 2377.87
     },
     "CSL8-A": {
-     "total": 2611.98
+     "total": 2619.33
     },
     "CSL16-N": {
-     "total": 3195.71
+     "total": 3205.55
     },
     "CSL16-A": {
-     "total": 3478.98
+     "total": 3488.45
     },
     "RP1Q": {
-     "total": 2166.65
+     "total": 2175.38
     },
     "GI": {
-     "total": 1277.41
+     "total": 1279.29
     }
    }
   }
