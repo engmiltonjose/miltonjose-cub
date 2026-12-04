@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T13:08:46+00:00",
+ "gerado_em": "2026-12-04T19:40:17+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -86,11 +86,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "ES": {
    "arquivo": "cub-ES.json",
@@ -100,11 +100,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "GO": {
    "arquivo": "cub-GO.json",
@@ -114,11 +114,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "MA": {
    "arquivo": "cub-MA.json",
@@ -150,16 +150,16 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": false,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     },
     "cbic-39": {
      "nome": "Sinduscon-GV",
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": false,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     },
     "cbic-36": {
      "nome": "Sinduscon Norte",
@@ -194,7 +194,7 @@
      "meses": 22
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "MS": {
    "arquivo": "cub-MS.json",
@@ -232,11 +232,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "PB": {
    "arquivo": "cub-PB.json",
@@ -260,11 +260,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "PI": {
    "arquivo": "cub-PI.json",
