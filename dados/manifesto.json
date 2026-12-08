@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T00:17:30+00:00",
+ "gerado_em": "2026-12-08T18:33:56+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -394,11 +394,11 @@
      "origem": "https://sinduscon-se.com.br/cub",
      "principal": true,
      "primeiro": "2016-01",
-     "ultimo": "2026-10",
-     "meses": 121
+     "ultimo": "2026-11",
+     "meses": 122
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "SP": {
    "arquivo": "cub-SP.json",
