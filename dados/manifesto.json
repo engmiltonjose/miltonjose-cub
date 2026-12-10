@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T22:17:46+00:00",
+ "gerado_em": "2026-12-10T01:21:01+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -44,11 +44,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "BA": {
    "arquivo": "cub-BA.json",
@@ -128,11 +128,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "MG": {
    "arquivo": "cub-MG.json",
@@ -190,8 +190,8 @@
      "origem": "https://sinduscon-mg.org.br/cub/",
      "principal": true,
      "primeiro": "2025-01",
-     "ultimo": "2026-10",
-     "meses": 22
+     "ultimo": "2026-11",
+     "meses": 23
     }
    },
    "ultimo": "2026-11"
@@ -246,11 +246,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-10",
-     "meses": 133
+     "ultimo": "2026-11",
+     "meses": 134
     }
    },
-   "ultimo": "2026-10"
+   "ultimo": "2026-11"
   },
   "PE": {
    "arquivo": "cub-PE.json",
