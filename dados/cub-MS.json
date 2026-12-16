@@ -9746,6 +9746,140 @@
      "coletado_em": "2026-11-21"
     }
    }
+  },
+  "2026-11": {
+   "sinduscon-ms": {
+    "sem": {
+     "valores": {
+      "R1-N": {
+       "total": 2187.53
+      },
+      "R1-A": {
+       "total": 2702.5
+      },
+      "R1-B": {
+       "total": 1864.45
+      },
+      "PP4-B": {
+       "total": 1799.75
+      },
+      "PP4-N": {
+       "total": 2125.91
+      },
+      "R8-A": {
+       "total": 2248.29
+      },
+      "R8-B": {
+       "total": 1724.1
+      },
+      "R8-N": {
+       "total": 1882.98
+      },
+      "R16-A": {
+       "total": 2432.52
+      },
+      "PIS": {
+       "total": 1292.11
+      },
+      "R16-N": {
+       "total": 1832.45
+      },
+      "CAL8-N": {
+       "total": 2225.14
+      },
+      "CAL8-A": {
+       "total": 2365.32
+      },
+      "CSL8-N": {
+       "total": 1901.67
+      },
+      "CSL8-A": {
+       "total": 2067.39
+      },
+      "CSL16-N": {
+       "total": 2553.15
+      },
+      "CSL16-A": {
+       "total": 2770.82
+      },
+      "RP1Q": {
+       "total": 1901.84
+      },
+      "GI": {
+       "total": 1060.78
+      }
+     },
+     "origem": {
+      "arquivo": "http://sindusconms.com.br/wp-content/uploads/2026/12/11-NOV-NBR_12721_2006.pdf"
+     },
+     "coletado_em": "2026-12-16"
+    },
+    "com": {
+     "valores": {
+      "R1-B": {
+       "total": 1763.02
+      },
+      "R1-N": {
+       "total": 2046.2
+      },
+      "R1-A": {
+       "total": 2549.13
+      },
+      "PP4-B": {
+       "total": 1714.42
+      },
+      "PP4-N": {
+       "total": 2000.93
+      },
+      "R8-A": {
+       "total": 2129.63
+      },
+      "R8-B": {
+       "total": 1643.9
+      },
+      "R8-N": {
+       "total": 1770.61
+      },
+      "R16-A": {
+       "total": 2299.2
+      },
+      "PIS": {
+       "total": 1223.01
+      },
+      "R16-N": {
+       "total": 1724.35
+      },
+      "CAL8-N": {
+       "total": 2099.69
+      },
+      "CAL8-A": {
+       "total": 2238.67
+      },
+      "CSL8-N": {
+       "total": 1788.65
+      },
+      "CSL8-A": {
+       "total": 1951.28
+      },
+      "CSL16-N": {
+       "total": 2403.11
+      },
+      "CSL16-A": {
+       "total": 2616.18
+      },
+      "RP1Q": {
+       "total": 1766.34
+      },
+      "GI": {
+       "total": 997.91
+      }
+     },
+     "origem": {
+      "arquivo": "http://sindusconms.com.br/wp-content/uploads/2026/12/11-NOVEMBRO-DESONERADO-NBR_12721_2006.pdf"
+     },
+     "coletado_em": "2026-12-16"
+    }
+   }
   }
  }
 }
