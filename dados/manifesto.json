@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T17:10:07+00:00",
+ "gerado_em": "2026-12-18T16:40:29+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -218,11 +218,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": true,
      "primeiro": "2015-10",
-     "ultimo": "2026-11",
-     "meses": 134
+     "ultimo": "2026-12",
+     "meses": 135
     }
    },
-   "ultimo": "2026-11"
+   "ultimo": "2026-12"
   },
   "PA": {
    "arquivo": "cub-PA.json",
@@ -296,11 +296,11 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": false,
      "primeiro": "2015-10",
-     "ultimo": "2026-11",
-     "meses": 134
+     "ultimo": "2026-12",
+     "meses": 135
     }
    },
-   "ultimo": "2026-11"
+   "ultimo": "2026-12"
   },
   "RJ": {
    "arquivo": "cub-RJ.json",
