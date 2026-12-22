@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T13:30:24+00:00",
+ "gerado_em": "2026-12-22T17:54:06+00:00",
  "projetos": [
   "R1-B",
   "PP4-B",
@@ -158,8 +158,8 @@
      "origem": "CBIC — http://cub.org.br/cub-m2-estadual/",
      "principal": false,
      "primeiro": "2015-10",
-     "ultimo": "2026-11",
-     "meses": 134
+     "ultimo": "2026-12",
+     "meses": 135
     },
     "cbic-36": {
      "nome": "Sinduscon Norte",
@@ -194,7 +194,7 @@
      "meses": 23
     }
    },
-   "ultimo": "2026-11"
+   "ultimo": "2026-12"
   },
   "MS": {
    "arquivo": "cub-MS.json",
