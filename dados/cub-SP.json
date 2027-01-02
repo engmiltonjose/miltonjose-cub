@@ -15132,6 +15132,148 @@
      "coletado_em": "2026-12-02"
     }
    }
+  },
+  "2026-12": {
+   "sinduscon-sp": {
+    "com": {
+     "valores": {
+      "R1-B": {
+       "total": 2136.83
+      },
+      "R1-N": {
+       "total": 2608.22
+      },
+      "R1-A": {
+       "total": 3168.77
+      },
+      "PP4-B": {
+       "total": 2002.59
+      },
+      "PP4-N": {
+       "total": 2482.66
+      },
+      "R8-A": {
+       "total": 2560.07
+      },
+      "R8-B": {
+       "total": 1907.11
+      },
+      "R8-N": {
+       "mo": 1207.55,
+       "mat": 903.48,
+       "adm": 62.61,
+       "eq": 0.0,
+       "total": 2173.64
+      },
+      "R16-A": {
+       "total": 2769.52
+      },
+      "PIS": {
+       "total": 1488.23
+      },
+      "R16-N": {
+       "total": 2114.29
+      },
+      "CAL8-N": {
+       "total": 2525.79
+      },
+      "CAL8-A": {
+       "total": 2677.41
+      },
+      "CSL8-N": {
+       "total": 2171.25
+      },
+      "CSL8-A": {
+       "total": 2341.52
+      },
+      "CSL16-N": {
+       "total": 2898.04
+      },
+      "CSL16-A": {
+       "total": 3120.76
+      },
+      "RP1Q": {
+       "total": 2314.99
+      },
+      "GI": {
+       "total": 1232.33
+      }
+     },
+     "origem": {
+      "pagina": "https://sindusconsp.com.br/download/boletim-economico-dezembro-2026-com-desoneracao/"
+     },
+     "coletado_em": "2027-01-02"
+    },
+    "sem": {
+     "valores": {
+      "R1-B": {
+       "total": 2204.77
+      },
+      "R1-N": {
+       "total": 2704.06
+      },
+      "R1-A": {
+       "total": 3272.78
+      },
+      "PP4-B": {
+       "total": 2059.85
+      },
+      "PP4-N": {
+       "total": 2567.38
+      },
+      "R8-A": {
+       "total": 2640.46
+      },
+      "R8-B": {
+       "total": 1960.92
+      },
+      "R8-N": {
+       "mo": 1283.8,
+       "mat": 903.48,
+       "adm": 62.61,
+       "eq": 0.0,
+       "total": 2249.89
+      },
+      "R16-A": {
+       "total": 2859.87
+      },
+      "PIS": {
+       "total": 1534.49
+      },
+      "R16-N": {
+       "total": 2187.68
+      },
+      "CAL8-N": {
+       "total": 2611.02
+      },
+      "CAL8-A": {
+       "total": 2763.45
+      },
+      "CSL8-N": {
+       "total": 2247.91
+      },
+      "CSL8-A": {
+       "total": 2420.23
+      },
+      "CSL16-N": {
+       "total": 3000.07
+      },
+      "CSL16-A": {
+       "total": 3225.56
+      },
+      "RP1Q": {
+       "total": 2407.31
+      },
+      "GI": {
+       "total": 1274.96
+      }
+     },
+     "origem": {
+      "pagina": "https://sindusconsp.com.br/download/boletim-economico-dezembro-2026-sem-desoneracao/"
+     },
+     "coletado_em": "2027-01-02"
+    }
+   }
   }
  }
 }
